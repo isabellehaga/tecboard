@@ -1,0 +1,8 @@
+modificações e novas funcionalidades:
+feat ou features/ descricao-da-modificacao
+
+correcao de problema
+    fix ou bugfix/ descricao-do-problema
+
+modificacao urgente da main
+    hotfix/descricao-do-problema
